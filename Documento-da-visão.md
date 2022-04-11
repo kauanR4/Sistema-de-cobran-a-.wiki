@@ -5,7 +5,10 @@ O objetivo desse documento é ter um melhor controle das caracteristicas para en
 Criação de um sistema que permite um controle, que possa enviar mensagem de cobranca conforme o cliente fica próximo de se tornar inadimplente por meio do WhatsApp, para que facilite o trabalho dos usuários, reduzindo o tempo gasto com as rotinas de gestores,supervisores e operadores de cobrança.
 # Posição
 ## Oportunidade
-### Introdução do problema
-| O Problema | Avaliação do Sistema de cobrança por mensagem de whatsapp |
-| ---        | ---                                                       |
+### Instrução do problema
+| O Problema | Avaliação do Sistema de cobrança |
+| ---        | ---                              |
+| O que afeta|
+| Impacto    |
+| Uma boa solução séria|
 
