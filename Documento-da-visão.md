@@ -6,6 +6,6 @@ Criação de um sistema que permite um controle, que possa enviar mensagem de co
 # Posição
 ## Oportunidade
 ### Introdução do problema
-| O Problema | Avaliação do Sistema de cobrança por mensagem do whatsapp |
+| O Problema | Avaliação do Sistema de cobrança por mensagem de whatsapp |
 | ---        | ---                                                       |
 
