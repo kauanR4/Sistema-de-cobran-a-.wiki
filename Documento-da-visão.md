@@ -1,11 +1,16 @@
 # 1 Introdução
 ##  1.1 Propósito deste projeto
-O objetivo desse documento é ter um melhor controle das caracteristicas para entregar uma boa solução para o Sistema de cobrança por mensagem de whatsapp, melhorando a qualidade de seu serviço.
+Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento do Sistema de cobrança por mensagem de whatsapp melhorando a qualidade seu serviço.
 ### 1.2  Escopo 
-Criação de um sistema que permite um controle, que possa enviar mensagem de cobranca conforme o cliente fica próximo de se tornar inadimplente por meio do WhatsApp, para que facilite o trabalho dos usuários, reduzindo o tempo gasto com as rotinas de gestores,supervisores e operadores de cobrança.
-# Posição
-## Oportunidade
-### Instrução do problema
+Este projeto tem como finalidade auxiliar a gestão, supervisão e operação de cobrança de créditos de uma empresa de cobrança de crédito. A empresa busca uma solução que facilita o trabalho dos funcionários, realizado o tempo gasto com as rotinas dos gestores, supervisores e operadores de cobrança.
+
+A Criação da solução irá permitir a identificação dos clientes inadimplente e o envio da sua situação por WhatsApp.
+
+### 1.3 visão geral 
+Este documento descreve os detalhes sobre as características do Sistema de cobrança a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
+# 2. Posição
+## 2.1 Oportunidade de Negócio
+### 2.3 Instrução do problema
 | O Problema | Avaliação do Sistema de cobrança |
 | ---        | ---                              |
 | O que afeta|
