@@ -10,10 +10,14 @@ A Criação da solução irá permitir a identificação dos clientes inadimplen
 Este documento descreve os detalhes sobre as características do Sistema de cobrança a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
 # 2. Posição
 ## 2.1 Oportunidade de Negócio
+Uma boa mensagem de cobrança é suficiente para evitar situações de inadimplência de preserva a saúde financeira da sua empresa. 
+Para começar, existem clientes que simplesmente se esquecem da pagar a fatura, e um aviso de vencimento resolve facilmente esse problema. Em caso de atraso no pagamento, uma sequência de mensagens mostra que a empresa cobra de forma profissional e estimula a adimplência do cliente.
+
+Nosso projeto visa solucionar estes problemas por meio de mensagens de cobrança para poder informa o cliente.
 ### 2.3 Instrução do problema
 | O Problema | Avaliação do Sistema de cobrança |
 | ---        | ---                              |
-| O que afeta|
-| Impacto    |
-| Uma boa solução séria|
+| O que afeta| Falta de pagamento dos clientes  |
+| Impacto    | 
+| Uma boa solução séria| Um atendimento de qualidade com os clientes |
 
