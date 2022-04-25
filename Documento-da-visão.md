@@ -13,11 +13,11 @@ Este documento descreve os detalhes sobre as características do Sistema de cobr
 Uma boa mensagem de cobrança é suficiente para evitar situações de inadimplência de preserva a saúde financeira da sua empresa. 
 Para começar, existem clientes que simplesmente se esquecem da pagar a fatura, e um aviso de vencimento resolve facilmente esse problema. Em caso de atraso no pagamento, uma sequência de mensagens mostra que a empresa cobra de forma profissional e estimula a adimplência do cliente.
 
-Nosso projeto visa solucionar estes problemas por meio de mensagens de cobrança para poder informa o cliente.
+Nosso projeto visa soluciona problemas por meio do sistema de cobrança por mensagem para poder informa o cliente de forma educadamente.
 ### 2.3 Instrução do problema
 | O Problema | Avaliação do Sistema de cobrança |
 | ---        | ---                              |
-| O que afeta| Falta de pagamento dos clientes  |
+| O que afeta| compreensão, pagamento, clientes |
 | Impacto    | 
 | Uma boa solução séria| Um atendimento de qualidade com os clientes |
 
