@@ -11,14 +11,18 @@ Este documento descreve os detalhes sobre as características do Sistema de cobr
 # 2. Posição
 ## 2.1 Oportunidade de Negócio
 Uma boa mensagem de cobrança é suficiente para evitar situações de inadimplência de preserva a saúde financeira da sua empresa. 
-Para começar, existem clientes que simplesmente se esquecem da pagar a fatura, e um aviso de vencimento resolve facilmente esse problema. Em caso de atraso no pagamento, uma sequência de mensagens mostra que a empresa cobra de forma profissional e estimula a adimplência do cliente.
+Para começar, existem clientes que simplesmente se esquecem de pagar a fatura, e um aviso de vencimento resolve facilmente esse problema. Em caso de atraso no pagamento, uma sequência de mensagens mostra que a empresa cobra de forma profissional e estimula a adimplência do cliente.
 
 Nosso projeto visa soluciona problemas por meio do sistema de cobrança por mensagem para poder informa o cliente de forma educadamente.
 ### 2.2 Instrução do problema
 | O Problema | Avaliação do Sistema de cobrança |
 | ---        | ---                              |
-| O que afeta| compreensão, pagamento, clientes |
+| O que afeta| compreensão, pagamento dos clientes |
 | cujo o Impacto | é a situação de inadimplência dos clientes | 
 | Uma boa solução séria| Um atendimento de qualidade com os clientes |
-### 2.3 Instrução de posição do produto
-| Para | 
+### 2.3 Instrução de posição do sistema
+| Para | que serve o sistema de cobrança |
+|---   | ---                             |
+| que  | necessita sempre de uma atualização para o controle de Cobrança |
+| o(a) | sistema de cobrança é uma aplicação que faz cobranças por mensagem via WhatsApp |
+| que  | faz o controle e informa a fatura do cliente mantendo, e aumentando o controle do Sistema |
