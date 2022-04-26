@@ -14,10 +14,11 @@ Uma boa mensagem de cobrança é suficiente para evitar situações de inadimpl�
 Para começar, existem clientes que simplesmente se esquecem da pagar a fatura, e um aviso de vencimento resolve facilmente esse problema. Em caso de atraso no pagamento, uma sequência de mensagens mostra que a empresa cobra de forma profissional e estimula a adimplência do cliente.
 
 Nosso projeto visa soluciona problemas por meio do sistema de cobrança por mensagem para poder informa o cliente de forma educadamente.
-### 2.3 Instrução do problema
+### 2.2 Instrução do problema
 | O Problema | Avaliação do Sistema de cobrança |
 | ---        | ---                              |
 | O que afeta| compreensão, pagamento, clientes |
-| Impacto    | 
+| cujo o Impacto | é a situação de inadimplência dos clientes | 
 | Uma boa solução séria| Um atendimento de qualidade com os clientes |
-
+### 2.3 Instrução de posição do produto
+| Para | 
