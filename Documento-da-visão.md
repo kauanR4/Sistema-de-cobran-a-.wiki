@@ -31,4 +31,5 @@ Nosso projeto visa soluciona problemas por meio do sistema de cobrança por mens
 | Nome | Descrição| Responsabilidade |
 | ---  | ---      | ---              |
 | Equipe de Desenvolvimento | Estudantes do Instituto Federal do Piauí Campus Angical da disciplina APS | Desenvolver e implementar o software |
-| Equipe de Gestão do Projeto| 
+| Equipe de Gestão do Projeto| Estudantes do Instituto Federal do Piauí Campus Angical disciplina APS | Gerar um desenvolvimento do produto identificando o problema e apontando caminhos e soluções. |
+| Clientes | 
