@@ -26,10 +26,22 @@ Nosso projeto visa soluciona problemas por meio do sistema de cobrança por mens
 | que  | necessita sempre de uma atualização para o controle de Cobrança |
 | o(a) | sistema de cobrança é uma aplicação que faz cobranças por mensagem via WhatsApp |
 | que  | faz o controle e informa a fatura do cliente mantendo, e aumentando o controle do Sistema |
+| diferente do | Método tradicional feito pessoalmente, com o app se torna mais rápido e pratico | 
+| nosso produto| é uma alternativa gratuita e funcional para o problema existente. |
 # 3 Descrições da parte interessada e do Usuário 
 ## 3.1 Resumo da parte interessada
 | Nome | Descrição| Responsabilidade |
 | ---  | ---      | ---              |
 | Equipe de Desenvolvimento | Estudantes do Instituto Federal do Piauí Campus Angical da disciplina APS | Desenvolver e implementar o software |
 | Equipe de Gestão do Projeto| Estudantes do Instituto Federal do Piauí Campus Angical disciplina APS | Gerar um desenvolvimento do produto identificando o problema e apontando caminhos e soluções. |
+| Cliente | Centro de Angical do piauí | Disponibilizar informações sobre os clientes. |
 ### 3.2 Resumo do Usuário 
+| Nome | Descrição |
+|---   |---        |
+| Funcionário | Utilizará o software para a verificação do pagamento e fatura do cliente |
+| Cliente     | será notificado sobre o vencimento da fatura |
+| Empresa     | Poderá comunicar aos Funcionários sobre as atualizações do aplicativo, para que não ocorra problemas e assim melhorando seu trabalho e a comunicação com seus clientes |
+### 3.3 Ambiente do Usuário
+O software será usado em todos os navegadores, tendo seu uso otimizado para a Play Store versão 56.0.2924.87 devido a sua performance e por ter a maior base instalada dentre os outros navegadores WEB.
+
+  
