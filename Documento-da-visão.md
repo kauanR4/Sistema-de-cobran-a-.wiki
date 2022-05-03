@@ -42,6 +42,38 @@ Nosso projeto visa soluciona problemas por meio do sistema de cobrança por mens
 | Cliente     | será notificado sobre o vencimento da fatura |
 | Empresa     | Poderá comunicar aos Funcionários sobre as atualizações do aplicativo, para que não ocorra problemas e assim melhorando seu trabalho e a comunicação com seus clientes |
 ### 3.3 Ambiente do Usuário
-O software será usado em todos os navegadores, tendo seu uso otimizado para a Play Store versão 56.0.2924.87 devido a sua performance e por ter a maior base instalada dentre os outros navegadores WEB.
-
-  
+O software será usado em todos os navegadores, tendo seu uso otimizado para a Play Store versão 30.2.18-21 devido a sua performance e por ter a maior base instalada dentre os outros navegadores WEB.
+### 3.4 Perfis dos Usuários
+### 3.4.1 Corpo docente
+| Representante | Funcionário |
+| ---         | ---                     |
+| Descrição   | Buscar uma forma eficiente para a cobrança dos cliente mantendo os responsáveis informados |
+| Responsabilidades | Fornecer as informações dos Clientes inadimplentes na Empresa. |
+| Critérios de sucesso | Diminuir a inadimplência, informando aos responsáveis sobre suas faturas |
+| Envolvimento | Alto |
+| Comentário/Problema | - |
+### 3.4.2 Clientes 
+| Representante | Cliente |
+| ---           | ---     |
+| Descrição     | Clientes que utilizam o app irão adquirir seus serviços com mais rapidez  |
+| Responsabilidade | Instalar o app, colocar seus dados para utilizar o aplicativo de forma correta |
+| Critérios de sucesso | Manter o Sistema de Cobrança funcionando sem maiores dificuldades.|
+| Envolvimento | Baixo |
+| Comentário/Problema | Por não ser uma obrigatoriedade, algumas pessoas podem não usar o aplicativo e diminuir os downloads.|
+### 3.5 Principais necessidades da parte interessada ou do Usuário
+| Necessidade | Prioridade | Interesses | Solução atual | Solução proposta |
+| ---         | ---        | ---        | ---           | ---              |
+| Gerenciar o software | Alta | Manter o controle dos serviços fornecidos pelo app | Utilizar o aplicativo whatsapp | Divulgação do aplicativo|
+| Notificar os responsáveis | Alta | Notificar sobre suas atualizações | Os responsáveis recebem um SMS sobre a fatura do cliente | Os usuários receberão automaticamente uma notificação de atualização do app |
+# 5 Recursos do Produto 
+## 5.1 Manter Clientes e Funcionários informados 
+O sistema vai manter o cadastro dos clientes informado para o funcionário responsável pelo aplicativo.
+## 5.2 Controlar entrada e saídas dos usuários/clientes 
+Controlar entrada e saída dos usuários/clientes através de seu login e senha.
+### 5.3 Notificar o Funcionário
+Notificar os Funcionários sobre os Cadastros dos Clientes inadimplentes.
+### 5.4 Armazenamento de contas
+O sistema armazenará a conta de cada cliente inadimplente no sistema de cobrança.
+### 5.5 Consultar o Cliente
+Os responsáveis terão acesso ao histórico dos clientes com as seguintes informações : Vencimento, Valor, horário, Qualidade etc...   
+                                                                                               
