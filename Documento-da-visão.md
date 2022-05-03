@@ -65,6 +65,9 @@ O software será usado em todos os navegadores, tendo seu uso otimizado para a P
 | ---         | ---        | ---        | ---           | ---              |
 | Gerenciar o software | Alta | Manter o controle dos serviços fornecidos pelo app | Utilizar o aplicativo whatsapp | Divulgação do aplicativo|
 | Notificar os responsáveis | Alta | Notificar sobre suas atualizações | Os responsáveis recebem um SMS sobre a fatura do cliente | Os usuários receberão automaticamente uma notificação de atualização do app |
+# 4 Visão geral do produto
+## 4.1  Perspectiva do Produto
+O sistema irá oferecer uma maneira informatizada e eficiente de controlar o cadastro dos clientes utilizando um leitor de códigos de barra, existente na Empresa. O leitor vai fazer a identificação de cada cliente através do app, dessa forma os respectivos responsáveis receberão um SMS informando o horário de entrada ou saída do cliente. Cada responsável terá acesso ao histórico, que fornecerá informações como: Vencimento, Horário, qualidade do produto.
 # 5 Recursos do Produto 
 ## 5.1 Manter Clientes e Funcionários informados 
 O sistema vai manter o cadastro dos clientes informado para o funcionário responsável pelo aplicativo.
