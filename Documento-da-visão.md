@@ -38,9 +38,9 @@ Nosso projeto visa soluciona problemas por meio do sistema de cobrança por mens
 ### 3.2 Resumo do Usuário 
 | Nome | Descrição |
 |---   |---        |
-| Funcionário | Utilizará o software para a verificação do pagamento e fatura do cliente |
-| Cliente     | será notificado sobre o vencimento da fatura |
-| Empresa     | Poderá comunicar aos Funcionários sobre as atualizações do aplicativo, para que não ocorra problemas e assim melhorando seu trabalho e a comunicação com seus clientes |
+| Funcionário | Utilizará o Sistema para a verificação do pagamento e fatura do cliente |
+| Cliente     | será notificado sobre o vencimento da sua fatura |
+| Empresa     | Poderá comunicar aos Funcionários sobre as atualizações do Sistema, para que não ocorra problemas assim melhorando seu trabalho e a comunicação com seus clientes |
 ### 3.3 Ambiente do Usuário
 O software será usado em todos os navegadores, tendo seu uso otimizado para a Play Store versão 30.2.18-21 devido a sua performance e por ter a maior base instalada dentre os outros navegadores WEB.
 ### 3.4 Perfis dos Usuários
