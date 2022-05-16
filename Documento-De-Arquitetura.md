@@ -14,6 +14,6 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Caso de Uso | Descrição |
 | ---         | ---       |
 | Manter Cliente | Cadastrado no Sistema |
-| Forma de Pagamento | Pix, Boleto ou Débito |
-|  |  
+| Forma de Pagamento | Pix, Boleto, Débito ou Crédito |
+| Forma de cobrança | Por mensagem via whatsapp |  
  
