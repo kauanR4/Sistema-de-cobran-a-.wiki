@@ -7,9 +7,9 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ### 2.1 Atores de Casos de Usos
 | Ator | Descrição |
 | ---  | ---       |
-| Funcionário | O funcionário pode consulta os dados dos clientes inadimplêntes | 
+| Funcionário | O funcionário pode consulta os dados dos clientes inadimplentes | 
 | Cliente     | O cliente recebera um lembrete como SMS, E-mail, Whatsapp e até carta, avisando como será a forma de pagamento se é por via pix, boletos atualizados ou débito |
-| Empressa | A empresa poderá consulta os clientes inadimplêntes |
+| Empresa | A empresa poderá consulta os clientes inadimplentes |
 ### 2.2 Descrições de Casos de Uso
 | Caso de Uso | Descrição |
 | ---         | ---       |
