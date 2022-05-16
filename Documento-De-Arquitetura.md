@@ -3,4 +3,17 @@
 Este documento possui como finalidade a elucidação das questões relacionadas à implementação arquitetural do projeto de Sistema de Cobrança por Mensagem de Whatsapp, desenvolvido na disciplina do projeto de Sistema de Cobrança nos Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software, que possui como cliente principal professor da disciplina.
 ### 1.2 Escopo
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
+## 2. Visão dos Casos de Uso
 ### 2.1 Atores de Casos de Usos
+| Ator | Descrição |
+| ---  | ---       |
+| Funcionário | O funcionário pode consulta os dados dos clientes inadimplêntes | 
+| Cliente     | O cliente recebera um lembrete como SMS, E-mail, Whatsapp e até carta, avisando como será a forma de pagamento se é por via pix, boletos atualizados ou débito |
+| Empressa | A empresa poderá consulta os clientes inadimplêntes |
+### 2.2 Descrições de Casos de Uso
+| Caso de Uso | Descrição |
+| ---         | ---       |
+| Manter Cliente | Cadastrado no Sistema |
+| Forma de Pagamento | Pix, Boleto ou Débito |
+|  |  
+ 
