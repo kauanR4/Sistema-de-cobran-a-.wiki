@@ -18,7 +18,9 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | UC03 - Forma de cobrança | Por mensagem via whatsapp |
 | UC04 - Registrar lembrete | Registrar um novo lembrete para o determinado cliente |
 | UC05 - Consulta Cliente | Fazer uma buscar pelo histórico de um cliente inadimplente |
-| UC06 - Visualiza Fatura | Acessar fatura de um determinado cliente no Sistema |
+| UC06 - Visualizar Fatura | Acessar fatura de um determinado cliente no Sistema |
 | UC07 - Notificar Funcionário | Mandar um SMS, para os funcionários avisando o pagamento daquele cliente |
-| UC08 - 
+| UC08 - Registrar Data e Hora | Registrar uma nova data e hora, avisando o pagamento e o vencimento para aquele cliente |
+| UC09 - Visualizar número de cobrança | Acessar o número de cobranças feita por aquele funcionário no Sistema |
+| UC10 - Fazer Negociação | Realizar uma negociação com aquele cliente inadimplente | 
  
