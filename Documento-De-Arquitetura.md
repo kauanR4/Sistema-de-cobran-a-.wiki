@@ -9,7 +9,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | ---  | ---       |
 | Funcionário | O funcionário pode consulta os dados dos clientes inadimplentes | 
 | Cliente     | O cliente recebera um lembrete como SMS, E-mail, Whatsapp e até carta, avisando como será a forma de pagamento se é por via pix, boletos atualizados ou débito |
-| Empresa | A empresa poderá consulta os clientes inadimplentes |
+| Gerente | O Gerente poderá consulta os clientes inadimplentes |
 ### 2.2 Descrições de Casos de Uso
 | Caso de Uso | Descrição |
 | ---         | ---       |
