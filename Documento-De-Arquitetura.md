@@ -13,7 +13,12 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ### 2.2 Descrições de Casos de Uso
 | Caso de Uso | Descrição |
 | ---         | ---       |
-| Manter Cliente | Cadastrado no Sistema |
-| Forma de Pagamento | Pix, Boleto, Débito ou Crédito |
-| Forma de cobrança | Por mensagem via whatsapp |  
+| UC01 - Manter Cliente | Cadastrado no Sistema |
+| UC02 - Forma de Pagamento | Pix, Boleto, Débito ou Crédito |
+| UC03 - Forma de cobrança | Por mensagem via whatsapp |
+| UC04 - Registrar lembrete | Registrar um novo lembrete para o determinado cliente |
+| UC05 - Consulta Cliente | Fazer uma buscar pelo histórico de um cliente inadimplente |
+| UC06 - Visualiza Fatura | Acessar fatura de um determinado cliente no Sistema |
+| UC07 - Notificar Funcionário | Mandar um SMS, para os funcionários avisando o pagamento daquele cliente |
+| UC08 - 
  
