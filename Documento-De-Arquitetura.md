@@ -22,5 +22,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | UC07 - Notificar Funcionário | Mandar um SMS, para os funcionários avisando o pagamento daquele cliente |
 | UC08 - Registrar Data e Hora | Registrar uma nova data e hora, avisando o pagamento e o vencimento para aquele cliente |
 | UC09 - Visualizar número de cobrança | Acessar o número de cobranças feita por aquele funcionário no Sistema |
-| UC10 - Fazer Negociação | Realizar uma negociação com aquele cliente inadimplente | 
+| UC10 - Fazer Negociação | Realizar uma negociação com aquele cliente inadimplente |
+# 3. Visão Lógica
+## 3.1 Classe 
  
