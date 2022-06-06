@@ -27,4 +27,6 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | UC10 - Fazer Negociação | Realizar uma negociação com aquele cliente inadimplente |
 # 3. Visão Lógica
 ## 3.1 Classe 
+![Untitled Diagram drawio (2)](https://user-images.githubusercontent.com/102622601/172214579-f9bb6e2a-365e-4e60-8cf2-00ef8e20f371.png)
+
  
