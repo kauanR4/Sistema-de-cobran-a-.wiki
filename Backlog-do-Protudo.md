@@ -18,7 +18,6 @@
 ### Histórias
 * US01 - Manter Cadastro
 * US02 - Manter Informações das contas
-* US08 - visualizar a minha fatura
 ### Valor Agregado 
 * O usuário gerente/funcionário conseguirá realizar ações básicas(cadastrar, deletar, editar, consultar e atualizar) as faturas dos clientes inadimplentes.
 * O cliente consiguirá visualizar as suas faturas pendentes.
@@ -32,7 +31,7 @@
 * O Usuário/Funcionário conseguirá realizar ações básicas(cadastrar, deletar, editar, consultar e atualizar) como abrir e encerrar negociações de contas com os clientes inadimplentes.
 * O cliente conseguirá ter o acompanhamento da sua negociação.
 ![Captura de tela de 2022-06-20 15-11-39](https://user-images.githubusercontent.com/102622601/174661747-fa785ca4-e8e2-465a-8476-6612786bec62.png)
-## Release 03 -
+
 
 
 
