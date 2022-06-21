@@ -55,24 +55,24 @@ O software será usado em todos os navegadores, tendo seu uso otimizado para a P
 ### 3.4.2 Clientes 
 | Representante | Cliente |
 | ---           | ---     |
-| Descrição     | Clientes que utilizam o app irão adquirir seus serviços com mais rapidez  |
-| Responsabilidade | Instalar o app, colocar seus dados para utilizar o aplicativo de forma correta |
+| Descrição     | Que os clientes que estão cadastrado no sistema, irão adquirir seus atendimentos com mais rapidez  |
+| Responsabilidade | Manter seus dados sempre atualizados de forma correta, para não ocorre erro no seu atendimento |
 | Critérios de sucesso | Manter o Sistema de Cobrança funcionando sem maiores dificuldades.|
 | Envolvimento | Baixo |
 | Comentário/Problema | Por não ser uma obrigatoriedade, algumas pessoas podem não usar o aplicativo e diminuir os downloads.|
 ### 3.5 Principais necessidades da parte interessada ou do Usuário
 | Necessidade | Prioridade | Interesses | Solução atual | Solução proposta |
 | ---         | ---        | ---        | ---           | ---              |
-| Gerenciar o software | Alta | Manter o controle dos serviços fornecidos pelo app | Utilizar o aplicativo whatsapp | Divulgação do aplicativo|
-| Notificar os responsáveis | Alta | Notificar sobre suas atualizações | Os responsáveis recebem um SMS sobre a fatura do cliente | Os usuários receberão automaticamente uma notificação de atualização do app |
+| Gerenciar o software | Alta | Manter o controle dos serviços fornecidos pelo sistema | Utilizar o aplicativo whatsapp | Divulgação do aplicativo|
+| Notificar os responsáveis | Alta | Notificar sobre suas faturas pendentes | Os responsáveis recebem um SMS sobre a fatura do cliente | Os usuários receberão automaticamente uma notificação do seu dia de pagamento |
 # 4 Visão geral do produto
 ## 4.1  Perspectiva do Produto
-O sistema irá oferecer uma maneira informatizada e eficiente de controlar o cadastro dos clientes utilizando um leitor de códigos de barra, existente na Empresa. O leitor vai fazer a identificação de cada cliente através do app, dessa forma os respectivos responsáveis receberão um SMS informando o horário de entrada ou saída do cliente. Cada responsável terá acesso ao histórico, que fornecerá informações como: Vencimento, Horário, qualidade do produto.
+O sistema irá oferecer uma maneira informatizada e eficiente de controlar o cadastro dos clientes utilizando um leitor de códigos de barra, existente na Empresa. O leitor vai fazer a identificação de cada cliente através do Sistema, dessa forma os respectivos responsáveis receberão um SMS informando o horário de entrada ou saída do cliente. Cada responsável terá acesso ao histórico, que fornecerá informações como: Vencimento, Horário, qualidade do produto.
 # 5 Recursos do Produto 
 ## 5.1 Manter Clientes e Funcionários informados 
-O sistema vai manter o cadastro dos clientes informado para o funcionário responsável pelo aplicativo.
+O sistema vai manter o cadastro dos clientes informado para o funcionário responsável pelo link.
 ## 5.2 Controlar entrada e saídas dos usuários/clientes 
-Controlar entrada e saída dos usuários/clientes através de seu login e senha.
+Controlar entrada e saída dos usuários/clientes através do link que será encaminhado pelo Sistema.
 ### 5.3 Notificar o Funcionário
 Notificar os Funcionários sobre os Cadastros dos Clientes inadimplentes.
 ### 5.4 Armazenamento de contas
