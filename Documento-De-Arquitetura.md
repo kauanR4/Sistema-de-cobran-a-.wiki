@@ -4,7 +4,8 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 ### 1.2 Escopo
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 ## 2. Visão dos Casos de Uso
-![Untitled Diagram drawio (1)](https://user-images.githubusercontent.com/102622601/171038861-66b4c178-6bc5-41af-a4d3-064a7cf766fb.png)
+![Untitled Diagram drawio (4)](https://user-images.githubusercontent.com/102622601/174868886-bd0d7e66-4545-4f8e-a719-453caae9a540.png)
+
 
 ### 2.1 Atores de Casos de Usos
 | Ator | Descrição |
@@ -27,6 +28,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | UC10 - Fazer Negociação | Realizar uma negociação com aquele cliente inadimplente |
 # 3. Visão Lógica
 ## 3.1 Classe 
-![Untitled Diagram drawio (2)](https://user-images.githubusercontent.com/102622601/172214579-f9bb6e2a-365e-4e60-8cf2-00ef8e20f371.png)
+![Untitled Diagram drawio (3)](https://user-images.githubusercontent.com/102622601/174865553-b76d3170-9e67-43fe-ba3e-e442a8c9c2b3.png)
+
 
  
